@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Business Days API, offered by Tachles Tools, provides a simple RESTful service to calculate business days, network days, and public holidays across 115 calendars in 24 countries. It supports adding or subtracting business days, counting working days between dates, and listing public holidays, with clear JSON responses. The API is designed for developers integrating date calculations into applications, spreadsheets, and automation workflows, offering free and paid plans with varying call limits.
+Business Days API, offered by Tachles Tools, provides a simple RESTful service to calculate business days, network days, and public holidays across 115 calendars in 24 countries. It supports adding or subtracting business days, counting working days between dates, and listing public holidays. Designed for developers integrating date calculations into applications, spreadsheets, and automation workflows, it offers free and paid plans with varying call limits. The service includes detailed holiday data sourced from the open date‑holidays project, CORS support for browser calls, and comprehensive documentation with examples and pricing information. holidays across 115 calendars in 24 countries. It supports adding or subtracting business days, counting working days between dates, and listing public holidays, with clear JSON responses. The API is designed for developers integrating date calculations into applications, spreadsheets, and automation workflows, offering free and paid plans with varying call limits.
 
-**Areas:** API · Business Days · Holiday Calendar · Developer Tools
+**Areas:** Business Days · Holiday Calendar · Developer Tools · Holiday API · Calendar · API
 
 ## Business Days API (Tachles Tools) on APIs.io
 
@@ -133,27 +133,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 47.0** — developing · rubric 0.28.0 · scored 2026-11-22
+**Kin Score 50.0** — developing · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 53.6 |
+| Discoverability | 62.5 |
 | Contract quality | 62.4 |
 | Contract governance | 79.1 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 54.8 |
-| Access clarity | 25.5 |
+| Access clarity | 31.6 |
 
-**Agent readiness 32.3** — agent-ready
+**Agent readiness 33.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
@@ -162,7 +162,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
@@ -171,7 +171,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tachlestools-com/](https://apis.io/providers/tachlestools-com/).
 
